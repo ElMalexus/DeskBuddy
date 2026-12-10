@@ -13,9 +13,6 @@ const int MQTT_PORT = 1883;
 //const char* MQTT_SERVER = "4.tcp.ngrok.io"; 
 //const int MQTT_PORT = 26167;
 
-// --- PINES PANTALLAS ---
-#define OLED_SDA 8
-#define OLED_SCL 9
 #define TFT_CS   10
 #define TFT_DC   7
 #define TFT_RST  15
@@ -23,13 +20,8 @@ const int MQTT_PORT = 1883;
 #define TFT_CLK  18 
 #define TFT_MISO 17
 
-// --- PINES AUDIO (Micrófono) ---
-#define I2S_MIC_SCK  12
-#define I2S_MIC_WS   11
-#define I2S_MIC_SD   13
 
-// --- CONTROLES Y PTT ---
-#define PIN_TOUCH_PTT 40  
+// --- CONTROLES ---
 #define PIN_CLK 4
 #define PIN_DT  5
 #define PIN_SW  6
