@@ -1,0 +1,11 @@
+#ifndef CONFIG_LOCAL_H
+#define CONFIG_LOCAL_H
+
+// Copia este archivo como Config.local.h y coloca tus datos localmente.
+// No agregues Config.local.h a Git.
+const char* WIFI_SSID = "TU_WIFI";
+const char* WIFI_PASSWORD = "TU_CONTRASENA";
+const char* MQTT_SERVER = "IP_LOCAL_DE_TU_BROKER";
+const int MQTT_PORT = 1883;
+
+#endif

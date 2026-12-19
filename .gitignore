@@ -1,0 +1,14 @@
+# Configuración local: nunca publicar credenciales ni direcciones privadas
+Config.local.h
+
+# Archivos generados por compilación
+build/
+.arduinoIDE/
+*.elf
+*.bin
+*.map
+
+# Archivos del sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
